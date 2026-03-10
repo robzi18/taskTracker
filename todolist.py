@@ -82,3 +82,6 @@ while keep_running:
     else:
         keep_running = False
         print("Goodbye!")
+boo = [1, 2, 3]
+for i in boo:
+    print(i)
